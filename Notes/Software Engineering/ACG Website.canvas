@@ -1,0 +1,8 @@
+{
+	"nodes":[
+		{"id":"3d1a093ec66932bc","type":"file","file":"ACG Website - Parent and Donor POV.md","x":140,"y":-400,"width":480,"height":500},
+		{"id":"a10d3f461733699b","type":"file","file":"Screenshot 2026-11-24 070304.png","x":-320,"y":-400,"width":400,"height":244},
+		{"id":"46543bee7f61dc7d","x":-320,"y":-140,"width":400,"height":270,"type":"file","file":"Screenshot 2026-11-24 070544.png"}
+	],
+	"edges":[]
+}

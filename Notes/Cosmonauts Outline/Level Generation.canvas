@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"558e1de2de76b0ef","x":274,"y":-780,"width":250,"height":60,"type":"text","text":"## Phase 1 Level Gen"},
+		{"id":"a714633916be5850","type":"text","text":"At the start of every game, a list [GameObject] is created called Rooms, which stores all tiles being used for the time being.\nDifferent sections of the list contain shiptiles and salvage tiles. Salvage tiles will be stored in memory when not in use to generate the next salvage with minimal loading time.","x":-180,"y":-750,"width":250,"height":380},
+		{"id":"bce03ca5bfd54f19","x":200,"y":-660,"width":397,"height":60,"type":"text","text":"list [GameObject] Rooms = new list [GameObject]"},
+		{"id":"6c619b81782edfee","x":960,"y":-450,"width":250,"height":105,"type":"text","text":"Control the maximum size of the ship with Rooms.getSize()"},
+		{"id":"ef343ccffe3734c4","x":274,"y":-500,"width":250,"height":82,"type":"text","text":"Determine amount of salvage rooms using level calculation"},
+		{"id":"1cabc3e22e1936e1","x":660,"y":-489,"width":250,"height":60,"type":"text","text":"instantiate all rooms according to ship layout"},
+		{"id":"14a9898ffc2e9f9e","x":660,"y":-294,"width":250,"height":60,"type":"text","text":"Instantiate new rooms"},
+		{"id":"d352530b07b4be16","x":255,"y":-345,"width":288,"height":81,"type":"text","text":"Use [[Maze Generator]] to determine layout of Salvage stations"},
+		{"id":"321b0a088d8ed6b7","x":660,"y":-140,"width":250,"height":60,"type":"text","text":"Populate rooms with entities"}
+	],
+	"edges":[
+		{"id":"7b24844d6f4cc293","fromNode":"bce03ca5bfd54f19","fromSide":"bottom","toNode":"1cabc3e22e1936e1","toSide":"top"},
+		{"id":"ab74cd7d6378bc0a","fromNode":"bce03ca5bfd54f19","fromSide":"bottom","toNode":"ef343ccffe3734c4","toSide":"top"},
+		{"id":"28f2ddcac47ebc10","fromNode":"1cabc3e22e1936e1","fromSide":"bottom","toNode":"14a9898ffc2e9f9e","toSide":"top"},
+		{"id":"f54cf755bb1c51e5","fromNode":"ef343ccffe3734c4","fromSide":"bottom","toNode":"d352530b07b4be16","toSide":"top"},
+		{"id":"6f17842cf35da16e","fromNode":"d352530b07b4be16","fromSide":"right","toNode":"14a9898ffc2e9f9e","toSide":"left"},
+		{"id":"672a417c90a263e5","fromNode":"14a9898ffc2e9f9e","fromSide":"bottom","toNode":"321b0a088d8ed6b7","toSide":"top"}
+	]
+}

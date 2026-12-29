@@ -1,0 +1,3 @@
+Pathing is managed using destination nodes from the script destNode. Monsters can path to nodes, and when they do, each node will be considered occupied. Every room has at least 1 node.
+
+Nodes are GameObjects attached to every room. If a monster is unable to move to the selected node and remains stationary for 2 seconds, it paths to the second closest node, regardless of whether or not it has been visited.

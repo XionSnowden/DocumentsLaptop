@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"4957bbf990c1965d","type":"text","text":"Basic Ship Room Interior Reference Images","x":-480,"y":-300,"width":240,"height":60},
+		{"id":"995f9a155a61bc99","type":"file","file":"Media/da8586ac-af7f-436f-9bc8-a6d3b055f62e.png","x":-740,"y":-200,"width":300,"height":200},
+		{"id":"ce4e7c174531e88b","type":"file","file":"Media/d2eb8a0b-43d0-4bc8-ae7c-fbd35a891c66.png","x":-778,"y":140,"width":836,"height":557},
+		{"id":"7fa67a63a4ce3b78","type":"file","file":"Media/c07b7e0b-74fa-4fee-96e6-d78408d403b9.png","x":-380,"y":-200,"width":400,"height":267}
+	],
+	"edges":[]
+}
